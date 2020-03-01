@@ -14,9 +14,7 @@ To configure each node you must run the corresponding setup file found in ``` sc
 ```bash
 #EX from root dir in the client node
 $ sudo ./scripts/setup/setup_pQUIC_Netns_Client.sh
-```
-
-The reason why all network configurations of PQUIC is in a separate network namespace is due to what we call [SSH problem](/Problems).  
+```  
     
 ## Starting PQUIC in VPN mode with unreliable multipath
 
