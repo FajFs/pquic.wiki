@@ -4,11 +4,11 @@ This page will explain the setup for a physical setup and also provide an identi
 ## Configure Physical Setup for PQUIC
 The configuration will be done on the following setup:
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="kP4WOmP"><a href="https://imgur.com/kP4WOmP">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+[pquic1](https://imgur.com/kP4WOmP)
 
 After configuration the setup will look like this:
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="kP4WOmP"><a href="https://imgur.com/kP4WOmP">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+[pquic2](https://imgur.com/uGR4oYc)
 
 To configure each node you must run the corresponding setup file found in ``` scripts/setup ```. These scripts will set up everything needed to run PQUIC in VPN mode e.i. configure network namespace, interfaces, routing, and forwarding. OBS! Modify the name of the interfaces in the scripts to match the name of your interfaces.
 ```bash
